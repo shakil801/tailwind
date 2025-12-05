@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>No Gap Dropdown</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased bg-gray-50">
+
+<nav class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex items-center justify-between h-16">
+
+      <div class="text-2xl font-bold text-blue-600">MyBrand</div>
+
+      <ul class="hidden md:flex space-x-8 font-medium items-center">
+
+        <!-- Services Dropdown -->
+        <li class="relative group pt-4 pb-4">
+          <button class="flex items-center space-x-1 hover:text-blue-600 transition">
+            <span>Services</span>
+            <span class="text-xs">▾</span>
+          </button>
+
+          <!-- FIXED: Gapless dropdown -->
+          <div class="absolute left-0 top-full -mt-1 hidden group-hover:block 
+                      bg-white border shadow-lg rounded-lg min-w-[12rem] z-50 py-3">
+            <ul class="px-4 space-y-2 text-sm">
+              <li class="hover:text-blue-600 cursor-pointer">Web Development</li>
+              <li class="hover:text-blue-600 cursor-pointer">App Development</li>
+              <li class="hover:text-blue-600 cursor-pointer">UI/UX Design</li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- Mega Menu -->
+        <li class="relative group pt-4 pb-4">
+          <button class="flex items-center space-x-1 hover:text-blue-600 transition">
+            <span>Products</span>
+            <span class="text-xs">▾</span>
+          </button>
+
+          <div class="absolute left-0 top-full -mt-1 hidden group-hover:block 
+                      bg-white border shadow-2xl rounded-xl z-50 p-6 w-[560px]">
+
+            <div class="grid grid-cols-3 gap-6 text-sm">
+
+              <div>
+                <h3 class="font-semibold mb-2 text-gray-700">Category 1</h3>
+                <ul class="space-y-2">
+                  <li class="hover:text-blue-600 cursor-pointer">CRM Tools</li>
+                  <li class="hover:text-blue-600 cursor-pointer">Billing System</li>
+                  <li class="hover:text-blue-600 cursor-pointer">Analytics</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="font-semibold mb-2 text-gray-700">Category 2</h3>
+                <ul class="space-y-2">
+                  <li class="hover:text-blue-600 cursor-pointer">AI Services</li>
+                  <li class="hover:text-blue-600 cursor-pointer">Chatbot</li>
+                  <li class="hover:text-blue-600 cursor-pointer">Automation</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="font-semibold mb-2 text-gray-700">Category 3</h3>
+                <ul class="space-y-2">
+                  <li class="hover:text-blue-600 cursor-pointer">Hosting</li>
+                  <li class="hover:text-blue-600 cursor-pointer">Domain</li>
+                  <li class="hover:text-blue-600 cursor-pointer">Security Tools</li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </li>
+
+        <li class="hover:text-blue-600 transition">Contact</li>
+      </ul>
+
+      <div class="md:hidden text-2xl">☰</div>
+    </div>
+  </div>
+</nav>
+
+<div class="h-20"></div>
+
+</body>
+</html>
